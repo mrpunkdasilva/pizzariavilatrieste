@@ -16,11 +16,19 @@ export async function PATCH(request: Request) {
   }
 
   const body = (await request.json()) as {
+    brandName?: string;
+    shortCode?: string;
+    city?: string;
+    neighborhood?: string;
+    address?: string;
+    hoursSummary?: string;
     manualMode?: StoreManualMode;
     closedMessage?: string;
     deliveryEstimate?: string;
     phoneDisplay?: string;
     whatsappDigits?: string;
+    pixKey?: string;
+    pixMerchantName?: string;
     neighborhoods?: NeighborhoodFee[];
   };
 

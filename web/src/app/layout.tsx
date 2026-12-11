@@ -1,11 +1,14 @@
 import type { Metadata } from 'next';
-import { SITE_CONFIG } from '@/lib/seed-data';
+import { getStoreSettings } from '@/lib/repositories';
 import './globals.css';
 
-export const metadata: Metadata = {
-  title: `${SITE_CONFIG.brandName} | Cardápio Online na Vila Nova Trieste, Jarinu - SP`,
-  description: `Monte sua pizza com tamanhos, meio a meio, bordas e envie seu pedido direto na ${SITE_CONFIG.neighborhood}, ${SITE_CONFIG.city} - ${SITE_CONFIG.state}.`,
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const settings = await getStoreSettings();
+  return {
+    title: `${settings.brandName} | Cardápio Online na ${settings.neighborhood}, ${settings.city}`,
+    description: `Monte sua pizza com tamanhos, meio a meio, bordas e envie seu pedido direto na ${settings.neighborhood}, ${settings.city}.`,
+  };
+}
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

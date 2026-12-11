@@ -16,11 +16,19 @@ let memoryOrders: OrderRecord[] = [];
 let memoryOrderCounter = 1000;
 let memorySettings: StoreSettings = {
   id: 'default',
+  brandName: SITE_CONFIG.brandName,
+  shortCode: SITE_CONFIG.shortCode,
+  city: SITE_CONFIG.city,
+  neighborhood: SITE_CONFIG.neighborhood,
+  address: SITE_CONFIG.address,
+  hoursSummary: SITE_CONFIG.hoursSummary,
   manualMode: 'auto',
   closedMessage: 'Estamos fechados no momento. Nosso forno funciona de terça a domingo, das 18h30 às 23h30.',
   deliveryEstimate: SITE_CONFIG.deliveryEstimate,
   phoneDisplay: SITE_CONFIG.phoneDisplay,
   whatsappDigits: SITE_CONFIG.whatsappDigits,
+  pixKey: SITE_CONFIG.pixKey,
+  pixMerchantName: SITE_CONFIG.pixMerchantName,
   neighborhoods: JARINU_NEIGHBORHOODS.map((n) => ({ ...n })),
 };
 
@@ -38,7 +46,18 @@ export async function getStoreSettings(): Promise<StoreSettings> {
   const col = db.collection<StoreSettings>('store_settings');
   const existing = await col.findOne({ id: 'default' }, { projection: { _id: 0 } });
   if (existing) {
-    return existing;
+    return {
+      ...memorySettings,
+      ...existing,
+      brandName: existing.brandName ?? memorySettings.brandName,
+      shortCode: existing.shortCode ?? memorySettings.shortCode,
+      city: existing.city ?? memorySettings.city,
+      neighborhood: existing.neighborhood ?? memorySettings.neighborhood,
+      address: existing.address ?? memorySettings.address,
+      hoursSummary: existing.hoursSummary ?? memorySettings.hoursSummary,
+      pixKey: existing.pixKey ?? memorySettings.pixKey,
+      pixMerchantName: existing.pixMerchantName ?? memorySettings.pixMerchantName,
+    };
   }
 
   await col.insertOne({ ...memorySettings });
@@ -46,14 +65,40 @@ export async function getStoreSettings(): Promise<StoreSettings> {
 }
 
 export async function updateStoreSettings(patch: {
+  brandName?: string;
+  shortCode?: string;
+  city?: string;
+  neighborhood?: string;
+  address?: string;
+  hoursSummary?: string;
   manualMode?: StoreManualMode;
   closedMessage?: string;
   deliveryEstimate?: string;
   phoneDisplay?: string;
   whatsappDigits?: string;
+  pixKey?: string;
+  pixMerchantName?: string;
   neighborhoods?: NeighborhoodFee[];
 }): Promise<StoreSettings> {
   const updateFields: Partial<StoreSettings> = {};
+  if (typeof patch.brandName === 'string' && patch.brandName.trim()) {
+    updateFields.brandName = patch.brandName.trim();
+  }
+  if (typeof patch.shortCode === 'string' && patch.shortCode.trim()) {
+    updateFields.shortCode = patch.shortCode.trim().toUpperCase().slice(0, 3);
+  }
+  if (typeof patch.city === 'string' && patch.city.trim()) {
+    updateFields.city = patch.city.trim();
+  }
+  if (typeof patch.neighborhood === 'string' && patch.neighborhood.trim()) {
+    updateFields.neighborhood = patch.neighborhood.trim();
+  }
+  if (typeof patch.address === 'string' && patch.address.trim()) {
+    updateFields.address = patch.address.trim();
+  }
+  if (typeof patch.hoursSummary === 'string' && patch.hoursSummary.trim()) {
+    updateFields.hoursSummary = patch.hoursSummary.trim();
+  }
   if (patch.manualMode === 'auto' || patch.manualMode === 'open' || patch.manualMode === 'closed') {
     updateFields.manualMode = patch.manualMode;
   }
@@ -68,6 +113,12 @@ export async function updateStoreSettings(patch: {
   }
   if (typeof patch.whatsappDigits === 'string' && patch.whatsappDigits.trim()) {
     updateFields.whatsappDigits = patch.whatsappDigits.replace(/\D/g, '');
+  }
+  if (typeof patch.pixKey === 'string') {
+    updateFields.pixKey = patch.pixKey.trim();
+  }
+  if (typeof patch.pixMerchantName === 'string' && patch.pixMerchantName.trim()) {
+    updateFields.pixMerchantName = patch.pixMerchantName.trim();
   }
   if (Array.isArray(patch.neighborhoods)) {
     updateFields.neighborhoods = patch.neighborhoods;
@@ -240,6 +291,18 @@ export async function findOrderByCode(code: string): Promise<OrderRecord | null>
   const doc = await db
     .collection<OrderRecord>('orders')
     .findOne({ code: formatted }, { projection: { _id: 0 } });
+  return doc ?? null;
+}
+
+export async function findOrderById(id: string): Promise<OrderRecord | null> {
+  const db = await getMongoDb();
+  if (!db) {
+    return memoryOrders.find((o) => o.id === id) ?? null;
+  }
+
+  const doc = await db
+    .collection<OrderRecord>('orders')
+    .findOne({ id }, { projection: { _id: 0 } });
   return doc ?? null;
 }
 

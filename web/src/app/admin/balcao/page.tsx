@@ -13,6 +13,7 @@ import type {
   StoreSettings,
 } from '@/lib/types';
 import { NativeDialog } from '@/components/NativeDialog';
+import { PixQrCard } from '@/components/PixQrCard';
 import { PizzaConfiguratorModal } from '@/components/PizzaConfiguratorModal';
 import { StoreStatusBadge } from '@/components/StoreStatusBadge';
 
@@ -86,6 +87,7 @@ export default function BalcaoPdvPage() {
 
   const [alertMessage, setAlertMessage] = useState('');
   const [lastOrder, setLastOrder] = useState<OrderRecord | null>(null);
+  const [showLastOrderPix, setShowLastOrderPix] = useState(false);
 
   const loadPdvData = useCallback(async (adminPin: string) => {
     setLoading(true);
@@ -214,6 +216,7 @@ export default function BalcaoPdvPage() {
       }
 
       setLastOrder(data.order);
+      setShowLastOrderPix(data.order.paymentMethod === 'Pix' && Boolean(settings?.pixKey));
       if (shouldPrint) {
         printReceipt(data.order);
       }
@@ -335,6 +338,27 @@ export default function BalcaoPdvPage() {
                 <Printer size={14} aria-hidden="true" />
                 Imprimir
               </button>
+              {lastOrder.paymentMethod === 'Pix' && settings?.pixKey && (
+                <button
+                  type="button"
+                  className="btn btn-outline"
+                  style={{ minHeight: '32px', padding: '0.2rem 0.6rem', fontSize: '0.78rem' }}
+                  onClick={() => setShowLastOrderPix((v) => !v)}
+                >
+                  {showLastOrderPix ? 'Ocultar QR Pix' : 'Ver QR Pix'}
+                </button>
+              )}
+            </div>
+          )}
+
+          {lastOrder && showLastOrderPix && settings?.pixKey && (
+            <div style={{ maxWidth: '380px', marginBottom: '1.25rem' }}>
+              <PixQrCard
+                pixKey={settings.pixKey}
+                merchantName={settings.pixMerchantName}
+                amount={lastOrder.total}
+                orderCode={lastOrder.code}
+              />
             </div>
           )}
 

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE buildprofiles SYSTEM "https://resources.jetbrains.com/writerside/1.0/build-profiles.dtd">
+<buildprofiles xsi:noNamespaceSchemaLocation="https://resources.jetbrains.com/writerside/1.0/build-profiles.xsd"
+               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+    <variables>
+        <color-preset>contrast</color-preset>
+        <primary-color>#B91C1C</primary-color>
+        <custom-favicons>vilatrieste-icon.svg</custom-favicons>
+        <link-color>#D97706</link-color>
+        <og-image>vilatrieste-icon.svg</og-image>
+        <og-twitter>vilatrieste-icon.svg</og-twitter>
+        <resizable-sidebar>true</resizable-sidebar>
+        <header-logo>vilatrieste-icon.svg</header-logo>
+    </variables>
+
+    <footer>
+        <copyright>2026 Pizzaria Vila Trieste. Todos os direitos reservados.</copyright>
+    </footer>
+
+    <build-profile instance="vt">
+        <variables>
+            <noindex-content>true</noindex-content>
+        </variables>
+    </build-profile>
+
+    <sitemap priority="0.35" change-frequency="monthly"/>
+    <llms-txt single-file="true" />
+
+</buildprofiles>

@@ -9,21 +9,23 @@ import type {
 } from './types';
 
 const address =
-  process.env.NEXT_PUBLIC_STORE_ADDRESS || 'Av. Atibaia, 3380 - Vila Nova Trieste, Jarinu - SP';
+  process.env.SEED_STORE_ADDRESS || 'Av. Atibaia, 3380 - Vila Nova Trieste, Jarinu - SP';
 
 export const SITE_CONFIG = {
-  brandName: process.env.NEXT_PUBLIC_STORE_NAME || 'Pizzaria Vila Trieste',
-  shortCode: process.env.NEXT_PUBLIC_STORE_SHORT_CODE || 'VT',
-  subtitle: process.env.NEXT_PUBLIC_STORE_SUBTITLE || 'Forno artesanal · Vila Nova Trieste',
-  city: process.env.NEXT_PUBLIC_STORE_CITY || 'Jarinu',
-  state: process.env.NEXT_PUBLIC_STORE_STATE || 'SP',
-  neighborhood: process.env.NEXT_PUBLIC_STORE_NEIGHBORHOOD || 'Vila Nova Trieste',
+  brandName: process.env.SEED_STORE_NAME || 'Pizzaria Vila Trieste',
+  shortCode: process.env.SEED_STORE_SHORT_CODE || 'VT',
+  subtitle: 'Forno artesanal · Vila Nova Trieste',
+  city: process.env.SEED_STORE_CITY || 'Jarinu',
+  state: 'SP',
+  neighborhood: process.env.SEED_STORE_NEIGHBORHOOD || 'Vila Nova Trieste',
   address,
-  zipCode: process.env.NEXT_PUBLIC_STORE_ZIPCODE || '13242-164',
-  phoneDisplay: process.env.NEXT_PUBLIC_STORE_PHONE || '(11) 90000-0000',
-  whatsappDigits: process.env.NEXT_PUBLIC_STORE_WHATSAPP || '5511900000000',
-  hoursSummary: process.env.NEXT_PUBLIC_STORE_HOURS || 'Terça a Domingo, 18h30 às 23h30',
-  deliveryEstimate: process.env.NEXT_PUBLIC_DELIVERY_ESTIMATE || '30 a 50 min na região',
+  zipCode: '13242-164',
+  phoneDisplay: process.env.SEED_STORE_PHONE || '(11) 90000-0000',
+  whatsappDigits: process.env.SEED_STORE_WHATSAPP || '5511900000000',
+  hoursSummary: process.env.SEED_STORE_HOURS || 'Terça a Domingo, 18h30 às 23h30',
+  deliveryEstimate: '30 a 50 min na região',
+  pixKey: process.env.SEED_PIX_KEY || '11900000000',
+  pixMerchantName: process.env.SEED_STORE_NAME || 'Pizzaria Vila Trieste',
   mapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`,
 };
 

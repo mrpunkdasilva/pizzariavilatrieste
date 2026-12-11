@@ -204,12 +204,12 @@ export function StorefrontClient({ initialItems, initialSettings }: Props) {
         <div className="container header-inner">
           <a href="#" className="brand">
             <span className="brand-mark" aria-hidden="true">
-              {SITE_CONFIG.shortCode}
+              {settings.shortCode}
             </span>
             <span className="brand-text">
-              <strong>{SITE_CONFIG.brandName}</strong>
+              <strong>{settings.brandName}</strong>
               <small>
-                {SITE_CONFIG.neighborhood} · {SITE_CONFIG.city}
+                {settings.neighborhood} · {settings.city}
               </small>
             </span>
           </a>
@@ -295,7 +295,7 @@ export function StorefrontClient({ initialItems, initialSettings }: Props) {
 
               <p className="hero-lead reveal-hero">
                 Escolha o tamanho, monte sua pizza inteira ou meio a meio, adicione borda recheada
-                e calcule a entrega por bairro em <strong>{SITE_CONFIG.city}</strong> sem taxa de
+                e calcule a entrega por bairro em <strong>{settings.city}</strong> sem taxa de
                 aplicativo.
               </p>
 
@@ -617,19 +617,19 @@ export function StorefrontClient({ initialItems, initialSettings }: Props) {
               <p className="section-eyebrow">Onde estamos</p>
               <h2 className="section-title">Visite ou retire no balcão em Jarinu</h2>
               <p className="section-subtitle">
-                Atendemos salão e delivery na região da {SITE_CONFIG.neighborhood}.
+                Atendemos salão e delivery na região da {settings.neighborhood}.
               </p>
 
               <dl className="location-details">
                 <div>
                   <dt>Endereço</dt>
                   <dd>
-                    {SITE_CONFIG.address} · CEP {SITE_CONFIG.zipCode}
+                    {settings.address} · CEP {SITE_CONFIG.zipCode}
                   </dd>
                 </div>
                 <div>
                   <dt>Horário</dt>
-                  <dd>{SITE_CONFIG.hoursSummary}</dd>
+                  <dd>{settings.hoursSummary}</dd>
                 </div>
                 <div>
                   <dt>WhatsApp</dt>
@@ -669,11 +669,11 @@ export function StorefrontClient({ initialItems, initialSettings }: Props) {
       <footer className="site-footer">
         <div className="container footer-inner">
           <div>
-            <strong>{SITE_CONFIG.brandName}</strong>
-            <p>{SITE_CONFIG.address}</p>
+            <strong>{settings.brandName}</strong>
+            <p>{settings.address}</p>
           </div>
           <p>
-            {SITE_CONFIG.hoursSummary} · WhatsApp {settings.phoneDisplay}
+            {settings.hoursSummary} · WhatsApp {settings.phoneDisplay}
           </p>
         </div>
       </footer>

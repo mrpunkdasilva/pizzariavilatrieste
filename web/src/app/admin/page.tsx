@@ -235,10 +235,16 @@ export default function AdminPage() {
   const [priceDrafts, setPriceDrafts] = useState<Record<string, string>>({});
 
   const [settings, setSettings] = useState<StoreSettings | null>(null);
+  const [brandNameDraft, setBrandNameDraft] = useState('');
+  const [shortCodeDraft, setShortCodeDraft] = useState('');
+  const [addressDraft, setAddressDraft] = useState('');
+  const [hoursDraft, setHoursDraft] = useState('');
   const [closedMsgDraft, setClosedMsgDraft] = useState('');
   const [estimateDraft, setEstimateDraft] = useState('');
   const [phoneDraft, setPhoneDraft] = useState('');
   const [whatsappDraft, setWhatsappDraft] = useState('');
+  const [pixKeyDraft, setPixKeyDraft] = useState('');
+  const [pixMerchantDraft, setPixMerchantDraft] = useState('');
   const [neighborhoodsDraft, setNeighborhoodsDraft] = useState<NeighborhoodFee[]>([]);
   const [newNeighName, setNewNeighName] = useState('');
   const [newNeighFee, setNewNeighFee] = useState('8.00');
@@ -300,10 +306,16 @@ export default function AdminPage() {
 
         if (settingsData.settings) {
           setSettings(settingsData.settings);
+          setBrandNameDraft(settingsData.settings.brandName ?? '');
+          setShortCodeDraft(settingsData.settings.shortCode ?? '');
+          setAddressDraft(settingsData.settings.address ?? '');
+          setHoursDraft(settingsData.settings.hoursSummary ?? '');
           setClosedMsgDraft(settingsData.settings.closedMessage);
           setEstimateDraft(settingsData.settings.deliveryEstimate);
           setPhoneDraft(settingsData.settings.phoneDisplay);
           setWhatsappDraft(settingsData.settings.whatsappDigits);
+          setPixKeyDraft(settingsData.settings.pixKey ?? '');
+          setPixMerchantDraft(settingsData.settings.pixMerchantName ?? '');
           setNeighborhoodsDraft(settingsData.settings.neighborhoods);
         }
 
@@ -396,10 +408,16 @@ export default function AdminPage() {
       method: 'PATCH',
       headers: { 'Content-Type': 'application/json', 'x-admin-pin': pin },
       body: JSON.stringify({
+        brandName: brandNameDraft,
+        shortCode: shortCodeDraft,
+        address: addressDraft,
+        hoursSummary: hoursDraft,
         closedMessage: closedMsgDraft,
         deliveryEstimate: estimateDraft,
         phoneDisplay: phoneDraft,
         whatsappDigits: whatsappDraft,
+        pixKey: pixKeyDraft,
+        pixMerchantName: pixMerchantDraft,
         neighborhoods: neighborhoodsDraft,
       }),
     });
@@ -1122,6 +1140,15 @@ export default function AdminPage() {
                           </strong>
 
                           <div style={{ display: 'flex', gap: '0.35rem' }}>
+                            <Link
+                              href={`/admin/pedidos/${order.id}`}
+                              className="btn btn-outline"
+                              style={{ padding: '0.45rem 0.65rem', fontSize: '0.8rem' }}
+                              aria-label={`Ver detalhes do pedido ${order.code}`}
+                              title="Ver detalhes"
+                            >
+                              <ExternalLink size={15} aria-hidden="true" />
+                            </Link>
                             <button
                               type="button"
                               className="btn btn-outline"
@@ -1275,15 +1302,27 @@ export default function AdminPage() {
                           </select>
                         </td>
                         <td>
-                          <button
-                            type="button"
-                            className="btn btn-outline"
-                            style={{ padding: '0.4rem 0.7rem' }}
-                            onClick={() => printOrderReceipt(order)}
-                            aria-label={`Imprimir comanda ${order.code}`}
-                          >
-                            <Printer size={15} aria-hidden="true" />
-                          </button>
+                          <div style={{ display: 'flex', gap: '0.35rem' }}>
+                            <Link
+                              href={`/admin/pedidos/${order.id}`}
+                              className="btn btn-outline"
+                              style={{ padding: '0.4rem 0.7rem' }}
+                              aria-label={`Ver detalhes de ${order.code}`}
+                              title="Ver detalhes"
+                            >
+                              <ExternalLink size={15} aria-hidden="true" />
+                            </Link>
+                            <button
+                              type="button"
+                              className="btn btn-outline"
+                              style={{ padding: '0.4rem 0.7rem' }}
+                              onClick={() => printOrderReceipt(order)}
+                              aria-label={`Imprimir comanda ${order.code}`}
+                              title="Imprimir comanda"
+                            >
+                              <Printer size={15} aria-hidden="true" />
+                            </button>
+                          </div>
                         </td>
                       </tr>
                     ))}
@@ -1531,6 +1570,48 @@ export default function AdminPage() {
                   </div>
                 </fieldset>
 
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 90px', gap: '0.65rem' }}>
+                  <div className="field-group">
+                    <label htmlFor="cfg-brand-name">Nome da loja</label>
+                    <input
+                      id="cfg-brand-name"
+                      type="text"
+                      value={brandNameDraft}
+                      onChange={(e) => setBrandNameDraft(e.target.value)}
+                    />
+                  </div>
+                  <div className="field-group">
+                    <label htmlFor="cfg-short-code">Sigla</label>
+                    <input
+                      id="cfg-short-code"
+                      type="text"
+                      maxLength={3}
+                      value={shortCodeDraft}
+                      onChange={(e) => setShortCodeDraft(e.target.value)}
+                    />
+                  </div>
+                </div>
+
+                <div className="field-group">
+                  <label htmlFor="cfg-address">Endereço completo</label>
+                  <input
+                    id="cfg-address"
+                    type="text"
+                    value={addressDraft}
+                    onChange={(e) => setAddressDraft(e.target.value)}
+                  />
+                </div>
+
+                <div className="field-group">
+                  <label htmlFor="cfg-hours">Horário de funcionamento exibido</label>
+                  <input
+                    id="cfg-hours"
+                    type="text"
+                    value={hoursDraft}
+                    onChange={(e) => setHoursDraft(e.target.value)}
+                  />
+                </div>
+
                 <div className="field-group">
                   <label htmlFor="cfg-closed-msg">Aviso quando a loja estiver fechada</label>
                   <textarea
@@ -1568,6 +1649,28 @@ export default function AdminPage() {
                     type="text"
                     value={whatsappDraft}
                     onChange={(e) => setWhatsappDraft(e.target.value)}
+                  />
+                </div>
+
+                <div className="field-group">
+                  <label htmlFor="cfg-pix-key">Chave Pix (CNPJ, Celular, E-mail ou Aleatória)</label>
+                  <input
+                    id="cfg-pix-key"
+                    type="text"
+                    placeholder="Ex.: 11900000000 ou CNPJ"
+                    value={pixKeyDraft}
+                    onChange={(e) => setPixKeyDraft(e.target.value)}
+                  />
+                </div>
+
+                <div className="field-group">
+                  <label htmlFor="cfg-pix-merchant">Nome do recebedor no Pix (até 25 chars)</label>
+                  <input
+                    id="cfg-pix-merchant"
+                    type="text"
+                    maxLength={25}
+                    value={pixMerchantDraft}
+                    onChange={(e) => setPixMerchantDraft(e.target.value)}
                   />
                 </div>
 

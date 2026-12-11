@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE instance-profile
+        SYSTEM "https://resources.jetbrains.com/writerside/1.0/product-profile.dtd">
+
+<instance-profile id="vt"
+                  name="Documentação Pizzaria Vila Trieste"
+                  start-page="Introduction.md">
+
+    <toc-element topic="Introduction.md"/>
+
+    <toc-element toc-title="Produto">
+        <toc-element topic="Software-Engineering-4Ps.md"/>
+        <toc-element topic="Lead-Dossier.md"/>
+        <toc-element topic="Conversion-Plan.md"/>
+        <toc-element topic="BDR.md"/>
+        <toc-element topic="Software-Engineering-Requirements.md"/>
+        <toc-element topic="Architecture-Decision-Record.md"/>
+        <toc-element topic="Used-Technologies.md"/>
+        <toc-element topic="Design-System.md"/>
+        <toc-element topic="Software-Engineering-Information-Architecture.md">
+            <toc-element topic="IA-Wireframes-Prototypes.md"/>
+            <toc-element topic="IA-Database-Design.md"/>
+        </toc-element>
+        <toc-element topic="Software-Engineering-UML-Diagrams.md">
+            <toc-element topic="UML-Use-Case-Diagrams.md"/>
+            <toc-element topic="UML-Class-Diagrams.md"/>
+            <toc-element topic="UML-Sequence-Diagrams.md"/>
+            <toc-element topic="UML-Activity-Diagrams.md"/>
+            <toc-element topic="UML-Component-Diagrams.md"/>
+            <toc-element topic="UML-Deployment-Diagrams.md"/>
+        </toc-element>
+        <toc-element topic="C4-Model.md">
+            <toc-element topic="C4-System-Context-Diagram.md"/>
+            <toc-element topic="C4-Container-Diagram.md"/>
+            <toc-element topic="C4-Component-Diagram.md"/>
+            <toc-element topic="C4-Code-Diagram.md"/>
+        </toc-element>
+        <toc-element topic="API-Documentation.md">
+            <toc-element topic="API-First-Methodology.md"/>
+            <toc-element topic="API-Design-Guidelines.md"/>
+        </toc-element>
+    </toc-element>
+
+    <toc-element toc-title="Projeto">
+        <toc-element topic="MVP-Trunk.md"/>
+        <toc-element topic="Milestones.md"/>
+        <toc-element topic="Epics.md"/>
+        <toc-element topic="User-Stories.md">
+            <toc-element toc-title="M1 Fundação e Infraestrutura">
+                <toc-element topic="US-001-nextjs-mongodb-setup.md"/>
+                <toc-element topic="US-002-design-system-golden-ratio.md"/>
+                <toc-element topic="US-003-store-hours-and-settings.md"/>
+            </toc-element>
+            <toc-element toc-title="M2 Cardápio e Personalização">
+                <toc-element topic="US-004-interactive-menu-catalog.md"/>
+                <toc-element topic="US-005-pizza-configurator-modal.md"/>
+                <toc-element topic="US-006-quick-add-and-bag-badges.md"/>
+            </toc-element>
+            <toc-element toc-title="M3 Sacola, Pix e Checkout WhatsApp">
+                <toc-element topic="US-007-passwordless-customer-login.md"/>
+                <toc-element topic="US-008-persistent-cart-and-delivery-fees.md"/>
+                <toc-element topic="US-009-brcode-pix-qrcode.md"/>
+                <toc-element topic="US-010-whatsapp-checkout-and-order-creation.md"/>
+                <toc-element topic="US-011-live-order-tracking.md"/>
+            </toc-element>
+            <toc-element toc-title="M4 Painel KDS, PDV Balcão e Gestão">
+                <toc-element topic="US-012-admin-pin-authentication.md"/>
+                <toc-element topic="US-013-store-open-close-control.md"/>
+                <toc-element topic="US-014-kds-kitchen-board-and-sound-alert.md"/>
+                <toc-element topic="US-015-order-history-and-details-page.md"/>
+                <toc-element topic="US-016-thermal-receipt-printing.md"/>
+                <toc-element topic="US-017-pdv-counter-and-phone-orders.md"/>
+                <toc-element topic="US-018-cashier-closing-and-csv-export.md"/>
+                <toc-element topic="US-019-menu-products-crud.md"/>
+                <toc-element topic="US-020-dynamic-store-and-neighborhood-settings.md"/>
+            </toc-element>
+        </toc-element>
+        <toc-element topic="Roadmap.md"/>
+        <toc-element topic="Labels.md"/>
+        <toc-element topic="Iteration.md"/>
+    </toc-element>
+
+    <toc-element toc-title="Pessoas">
+        <toc-element topic="User-Manual.md">
+            <toc-element topic="Common-Issues-And-How-to-Fix-Them.md"/>
+        </toc-element>
+        <toc-element topic="Sitemap.md"/>
+    </toc-element>
+
+    <toc-element toc-title="Processo">
+        <toc-element topic="Software-Engineering-Process.md"/>
+        <toc-element topic="Local-Development-Setup.md"/>
+        <toc-element topic="Setup-API.md"/>
+        <toc-element topic="Setup-Web.md"/>
+        <toc-element topic="Project-Structure-Overview.md"/>
+        <toc-element topic="Development-Process.md"/>
+        <toc-element topic="Git-Branching-Strategy.md"/>
+        <toc-element topic="CI-CD-Pipeline-Explained.md"/>
+        <toc-element topic="CI-CD-Pipeline.md"/>
+        <toc-element topic="Code-Style-Guide.md"/>
+        <toc-element topic="Testing-Strategy.md">
+            <toc-element topic="How-to-Write-a-Unit-Test.md"/>
+        </toc-element>
+        <toc-element topic="PR-Code-Review-Guidelines.md"/>
+        <toc-element topic="Logging-Best-Practices.md"/>
+        <toc-element topic="Health-Probes.md"/>
+        <toc-element topic="Daily-Standups.md"/>
+    </toc-element>
+
+</instance-profile>

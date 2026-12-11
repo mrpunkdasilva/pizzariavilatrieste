@@ -1,7 +1,7 @@
 {
   "nome": "Pizzaria Vila Trieste (Vila Nova Trieste - Jarinu)",
   "endereco": "Av. Atibaia, 3380 - Vila Nova Trieste, Jarinu - SP, 13242-164",
-  "telefone": "+55 11 99838-2587",
+  "telefone": "+55 11 90000-0000",
   "site": "",
   "email": "",
   "avaliacao": 4.3,
@@ -15,7 +15,7 @@
     "curadoria-2026-12",
     "r26-w50-jarinu-pizzaria"
   ],
-  "valorEstimado": 2200,
+  "valorEstimado": 2800,
   "score": 40,
   "grade": "C",
   "scoreBreakdown": {
@@ -29,14 +29,14 @@
   },
   "notas": [
     {
-      "texto": "Curadoria 4P concluída (2026-12-11). Matriz 6/6 (P1) e veredito GO. Observação: nome fantasia exato a confirmar na Vila Nova Trieste, Jarinu-SP (candidato principal: Pizzaria & Choperia Avellare, CNPJ 27.363.120/0001-00). Score CRM não ordena fila (decisão 003).",
+      "texto": "Curadoria 4P e plataforma completa concluídas (2026-12-11). Matriz 6/6 (P1) e veredito GO. Plataforma entregue em Next.js 15 + MongoDB 7 + KDS + PDV Balcão + QR Code Pix BR Code.",
       "criadoEm": "2026-12-11T00:20:00.000Z",
       "autor": "curadoria-4p-lead"
     }
   ],
   "followUps": [
     {
-      "titulo": "WA D0 — confirmar nome e enviar abordagem",
+      "titulo": "WA D0 — confirmar nome fantasia, chave Pix e WhatsApp oficial",
       "data": "2026-12-11",
       "status": "pendente",
       "criadoEm": "2026-12-11T00:20:00.000Z"
@@ -46,11 +46,11 @@
     "cnpj": "27.363.120/0001-00 (a confirmar)",
     "prioridade": "P1",
     "veredito": "GO",
-    "produtoRecomendado": "Landing page Astro + cardápio digital com pedido no WhatsApp",
-    "ticketFaixa": "R$ 1.500–3.500",
+    "produtoRecomendado": "Cardápio Online Next.js + MongoDB + Painel KDS + PDV Balcão + QR Code Pix",
+    "ticketFaixa": "R$ 1.800–3.500",
     "decisor": "a confirmar",
     "confiancaGeral": "média",
     "fontes": "IBGE Censo 2022; Serasa Experian; Guia Gourmet; Cardapio.menu",
-    "spec": "projects/pizzaria-vilatrieste/spec/4p-software.md"
+    "spec": "projects/pizzaria-vilatrieste/specs/Writerside/topics/Software-Engineering-4Ps.md"
   }
 }

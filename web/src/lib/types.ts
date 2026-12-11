@@ -55,11 +55,19 @@ export interface NeighborhoodFee {
 
 export interface StoreSettings {
   id: 'default';
+  brandName: string;
+  shortCode: string;
+  city: string;
+  neighborhood: string;
+  address: string;
+  hoursSummary: string;
   manualMode: StoreManualMode;
   closedMessage: string;
   deliveryEstimate: string;
   phoneDisplay: string;
   whatsappDigits: string;
+  pixKey: string;
+  pixMerchantName: string;
   neighborhoods: NeighborhoodFee[];
 }
 

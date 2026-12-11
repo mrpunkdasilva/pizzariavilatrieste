@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { SITE_CONFIG, formatBRL } from '@/lib/seed-data';
 import { getStoreStatus } from '@/lib/store-hours';
 import type { CartItem, FulfillmentType, OrderRecord, StoreSettings } from '@/lib/types';
+import { PixQrCard } from './PixQrCard';
 
 export interface CustomerProfile {
   name: string;
@@ -231,6 +232,15 @@ export function CartDrawer({
                 WhatsApp abaixo.
               </p>
             </div>
+
+            {confirmedOrder.order.paymentMethod === 'Pix' && settings.pixKey && (
+              <PixQrCard
+                pixKey={settings.pixKey}
+                merchantName={settings.pixMerchantName}
+                amount={confirmedOrder.order.total}
+                orderCode={confirmedOrder.order.code}
+              />
+            )}
 
             <a
               href={confirmedOrder.whatsappUrl}

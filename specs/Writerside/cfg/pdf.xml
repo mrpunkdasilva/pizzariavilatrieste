@@ -1,0 +1,11 @@
+<pdf landscape="true">
+    <cover-page>
+        <title>PixPro</title>
+        <description>Intelligent Image Processing Platform - Documentation</description>
+        <copyright>Equipe Opala © 2026</copyright>
+    </cover-page>
+    <header>PixPro Documentation</header>
+    <footer>Equipe Opala - PT.CSSD-352.GA.T2.26.M2</footer>
+    <toc-title>Table of Contents</toc-title>
+    <layout>Windows</layout>
+</pdf>
