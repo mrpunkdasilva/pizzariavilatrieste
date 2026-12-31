@@ -1,0 +1,704 @@
+{
+  "specs/payload-crm.json": {
+    "mtime": 1797021995.4437757,
+    "seen": 1798753788.926697,
+    "ast_hash": "d1df1861ff73431d884921a21266fe64",
+    "semantic_hash": ""
+  },
+  "web/next.config.ts": {
+    "mtime": 1797005023.0389364,
+    "seen": 1798753788.9267037,
+    "ast_hash": "ca89fe30af860065f277841c7326f90e",
+    "semantic_hash": ""
+  },
+  "web/package.json": {
+    "mtime": 1797019663.142332,
+    "seen": 1798753788.9267075,
+    "ast_hash": "584b8bdb7e7dc94333eef9ee621a1d7b",
+    "semantic_hash": ""
+  },
+  "web/src/app/admin/balcao/page.tsx": {
+    "mtime": 1797019719.298077,
+    "seen": 1798753788.9267108,
+    "ast_hash": "8f1d9dbaffd28aa281260356d83bf6d0",
+    "semantic_hash": ""
+  },
+  "web/src/app/admin/page.tsx": {
+    "mtime": 1797020237.334393,
+    "seen": 1798753788.9267132,
+    "ast_hash": "cf9fee3acf95f00154ac8baeb8b5ffa8",
+    "semantic_hash": ""
+  },
+  "web/src/app/admin/pedidos/[id]/page.tsx": {
+    "mtime": 1797019746.3073974,
+    "seen": 1798753788.9267156,
+    "ast_hash": "270392bef428027f798e68ef3efce9c1",
+    "semantic_hash": ""
+  },
+  "web/src/app/api/menu/[id]/route.ts": {
+    "mtime": 1797013768.522789,
+    "seen": 1798753788.926719,
+    "ast_hash": "1927a57e196e761918f56ea4c4bd7c40",
+    "semantic_hash": ""
+  },
+  "web/src/app/api/menu/route.ts": {
+    "mtime": 1797013768.499788,
+    "seen": 1798753788.9267418,
+    "ast_hash": "f621ad4e00f29a8dcc8249de25db5ced",
+    "semantic_hash": ""
+  },
+  "web/src/app/api/orders/[id]/route.ts": {
+    "mtime": 1797019746.2163928,
+    "seen": 1798753788.9267464,
+    "ast_hash": "e1b59c48fe30c7e56cf37ddc4870a3ad",
+    "semantic_hash": ""
+  },
+  "web/src/app/api/orders/route.ts": {
+    "mtime": 1797013768.5547907,
+    "seen": 1798753788.9267485,
+    "ast_hash": "9ddca7abbd041663a08676ad7c98cbc3",
+    "semantic_hash": ""
+  },
+  "web/src/app/api/orders/track/[code]/route.ts": {
+    "mtime": 1797013768.5767918,
+    "seen": 1798753788.9267504,
+    "ast_hash": "3bdbf4986641729e9342835fc166c5c9",
+    "semantic_hash": ""
+  },
+  "web/src/app/api/settings/route.ts": {
+    "mtime": 1797020220.2345574,
+    "seen": 1798753788.926753,
+    "ast_hash": "7d38290ac9f58af6162dc290eec4da4b",
+    "semantic_hash": ""
+  },
+  "web/src/app/layout.tsx": {
+    "mtime": 1797020237.196386,
+    "seen": 1798753788.9267545,
+    "ast_hash": "bc5fd86ca76e32ce36593eb76df2a363",
+    "semantic_hash": ""
+  },
+  "web/src/app/page.tsx": {
+    "mtime": 1797013812.6299458,
+    "seen": 1798753788.926756,
+    "ast_hash": "3813d20b42641fbd80e9aea0b7969a87",
+    "semantic_hash": ""
+  },
+  "web/src/components/CartDrawer.tsx": {
+    "mtime": 1797019719.2110727,
+    "seen": 1798753788.926757,
+    "ast_hash": "92a3e2b1ef54c770403e5c9a23f391b6",
+    "semantic_hash": ""
+  },
+  "web/src/components/ManualOrderModal.tsx": {
+    "mtime": 1797016606.21824,
+    "seen": 1798753788.9267583,
+    "ast_hash": "d0c5d7bf8de5ac03daa354d86b1ba3ed",
+    "semantic_hash": ""
+  },
+  "web/src/components/MenuMedia.tsx": {
+    "mtime": 1797005121.997784,
+    "seen": 1798753788.9267597,
+    "ast_hash": "a4f7f7ec39f923dea012c0c6355e997c",
+    "semantic_hash": ""
+  },
+  "web/src/components/NativeDialog.tsx": {
+    "mtime": 1797016720.6398158,
+    "seen": 1798753788.926761,
+    "ast_hash": "91755aac533bc3394ccf4776c498d1fd",
+    "semantic_hash": ""
+  },
+  "web/src/components/PixQrCard.tsx": {
+    "mtime": 1797020681.3301675,
+    "seen": 1798753788.9267623,
+    "ast_hash": "9fe36117b899d538d2a5c51290a2f7eb",
+    "semantic_hash": ""
+  },
+  "web/src/components/PizzaConfiguratorModal.tsx": {
+    "mtime": 1797018135.0358467,
+    "seen": 1798753788.9267635,
+    "ast_hash": "4a0ad472461ae83a905551aa50c52aa5",
+    "semantic_hash": ""
+  },
+  "web/src/components/StoreStatusBadge.tsx": {
+    "mtime": 1797013812.50994,
+    "seen": 1798753788.9267647,
+    "ast_hash": "8fade4d9acf6005c792c7901d89f6d1d",
+    "semantic_hash": ""
+  },
+  "web/src/components/StorefrontClient.tsx": {
+    "mtime": 1797020237.2583892,
+    "seen": 1798753788.9267662,
+    "ast_hash": "a5b5e3179efa1205a40adf4aefce2d9a",
+    "semantic_hash": ""
+  },
+  "web/src/lib/db.ts": {
+    "mtime": 1797005073.313399,
+    "seen": 1798753788.9267683,
+    "ast_hash": "a1c9c2866632e908c60a3498a81c0ba7",
+    "semantic_hash": ""
+  },
+  "web/src/lib/pix.ts": {
+    "mtime": 1797020680.97115,
+    "seen": 1798753788.9267702,
+    "ast_hash": "0b756a90e187f931695280ecb5cc1087",
+    "semantic_hash": ""
+  },
+  "web/src/lib/repositories.ts": {
+    "mtime": 1797020220.1725545,
+    "seen": 1798753788.9267716,
+    "ast_hash": "21de0ed83efa50d65d326782077e5172",
+    "semantic_hash": ""
+  },
+  "web/src/lib/seed-data.ts": {
+    "mtime": 1797020220.1135516,
+    "seen": 1798753788.926773,
+    "ast_hash": "b4c738a854bc2f3907cc22058bc24482",
+    "semantic_hash": ""
+  },
+  "web/src/lib/store-hours.ts": {
+    "mtime": 1797013768.439785,
+    "seen": 1798753788.9267743,
+    "ast_hash": "37b18f2e92d9e23bae1ff2085cc1647a",
+    "semantic_hash": ""
+  },
+  "web/src/lib/types.ts": {
+    "mtime": 1797020220.0495484,
+    "seen": 1798753788.9267752,
+    "ast_hash": "4dad5399a03348dbf67a02a723e5c9af",
+    "semantic_hash": ""
+  },
+  "web/tsconfig.json": {
+    "mtime": 1797005023.0639377,
+    "seen": 1798753788.9267766,
+    "ast_hash": "bb885b0d42d0beeb5889269270182a58",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1798748603.5943635,
+    "seen": 1798753788.9267778,
+    "ast_hash": "664bb3f07b44f70e7cf60b2d152159d2",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/API-Design-Guidelines.md": {
+    "mtime": 1790707611.7081425,
+    "seen": 1798753788.9267795,
+    "ast_hash": "d1c80701f1c95728686606cd55568393",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/API-Documentation.md": {
+    "mtime": 1796095032.2828143,
+    "seen": 1798753788.9267807,
+    "ast_hash": "e24573dfda36544499c98baa80da7f31",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/API-First-Methodology.md": {
+    "mtime": 1796095032.283566,
+    "seen": 1798753788.926782,
+    "ast_hash": "161f2f9929801c6b7391d80f9e29a1fa",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Architecture-Decision-Record.md": {
+    "mtime": 1797022356.3664079,
+    "seen": 1798753788.926783,
+    "ast_hash": "8bcd81b72641e790512ade40023377a4",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/BDR.md": {
+    "mtime": 1797022354.36731,
+    "seen": 1798753788.9267843,
+    "ast_hash": "f428fdc10adb54fdc44e1d0160cff740",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/C4-Code-Diagram.md": {
+    "mtime": 1796179433.8773634,
+    "seen": 1798753788.9267855,
+    "ast_hash": "c48e2c2b5995c57954573a108f9add08",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/C4-Component-Diagram.md": {
+    "mtime": 1796179463.380636,
+    "seen": 1798753788.9267871,
+    "ast_hash": "dafc821737db1f623b206eff0643fb58",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/C4-Container-Diagram.md": {
+    "mtime": 1797022272.3663042,
+    "seen": 1798753788.9267883,
+    "ast_hash": "1faeec58be296dd5f82c38445b9d89d2",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/C4-Model.md": {
+    "mtime": 1797022270.3672066,
+    "seen": 1798753788.9267893,
+    "ast_hash": "42fffcbead120b879d5756ea93a71c01",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/C4-System-Context-Diagram.md": {
+    "mtime": 1797022271.3662553,
+    "seen": 1798753788.9267912,
+    "ast_hash": "5cd1d3c7cfe6f745e8545ee0fd9a0112",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/CI-CD-Pipeline-Explained.md": {
+    "mtime": 1790707611.709764,
+    "seen": 1798753788.9267924,
+    "ast_hash": "c7a8390b888a9eac9c1c9fcf4abea7e9",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/CI-CD-Pipeline.md": {
+    "mtime": 1793098380.145219,
+    "seen": 1798753788.926794,
+    "ast_hash": "579487e773672c416dd8e8cbb268a8ab",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Code-Style-Guide.md": {
+    "mtime": 1791033399.7288268,
+    "seen": 1798753788.9267952,
+    "ast_hash": "4c2e66f9e206527fe08b692e06936d88",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Common-Issues-And-How-to-Fix-Them.md": {
+    "mtime": 1797022248.3661315,
+    "seen": 1798753788.9268005,
+    "ast_hash": "71f2212d61993d9d6f6e16705f33ea3c",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Conversion-Plan.md": {
+    "mtime": 1797022238.365643,
+    "seen": 1798753788.9268022,
+    "ast_hash": "781d09124ac401deed7758d53bf3a33f",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Daily-Standups.md": {
+    "mtime": 1790707611.7109582,
+    "seen": 1798753788.9268038,
+    "ast_hash": "f89853ff99ea949102087669349ae839",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Development-Process.md": {
+    "mtime": 1791033399.7298267,
+    "seen": 1798753788.926805,
+    "ast_hash": "8b828b6d335dd57ae3c91939ff506a3d",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Epics.md": {
+    "mtime": 1797022257.3695714,
+    "seen": 1798753788.9268064,
+    "ast_hash": "6f8bea007570b1d23fce73dc0d50ac1b",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Git-Branching-Strategy.md": {
+    "mtime": 1790707611.711741,
+    "seen": 1798753788.9268079,
+    "ast_hash": "cfca330d10396ef714bb6593c72aedb9",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Health-Probes.md": {
+    "mtime": 1791840180.9731047,
+    "seen": 1798753788.9268093,
+    "ast_hash": "6168f66eb0054e4739b9aec10b2d8e97",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/How-to-Write-a-Unit-Test.md": {
+    "mtime": 1790707611.7120657,
+    "seen": 1798753788.9268107,
+    "ast_hash": "ff62e743402c1d2ccc096bafa37113a3",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/IA-Database-Design.md": {
+    "mtime": 1790975447.95207,
+    "seen": 1798753788.9268122,
+    "ast_hash": "0d0b67a85d5b26904d99b906ae100213",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/IA-Wireframes-Prototypes.md": {
+    "mtime": 1790707611.7127326,
+    "seen": 1798753788.9268134,
+    "ast_hash": "27516fa401ec3c65d4ef5b6c0f1fa8da",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Introduction.md": {
+    "mtime": 1797022235.3664966,
+    "seen": 1798753788.9268146,
+    "ast_hash": "784be4a62afaf97f33172801c2dbeb54",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Iteration.md": {
+    "mtime": 1797022261.3657668,
+    "seen": 1798753788.9268157,
+    "ast_hash": "a4165e5c06bfdbff28a15cb6e0f6cfd8",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Labels.md": {
+    "mtime": 1797022260.365718,
+    "seen": 1798753788.926817,
+    "ast_hash": "510b8429e30433c7ca6c13a7b34632ed",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Lead-Dossier.md": {
+    "mtime": 1797022237.3665943,
+    "seen": 1798753788.9268184,
+    "ast_hash": "e36f7eaa87bdb7f68a8e9fc62a845a87",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Local-Development-Setup.md": {
+    "mtime": 1797022337.3674796,
+    "seen": 1798753788.9268196,
+    "ast_hash": "ed425671bb246076f0ed83693d39f9b6",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Logging-Best-Practices.md": {
+    "mtime": 1790707611.7133455,
+    "seen": 1798753788.9268208,
+    "ast_hash": "6571a8c02d8a2c9fb9db52b0326e142e",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/MVP-Trunk.md": {
+    "mtime": 1797022255.3684738,
+    "seen": 1798753788.9268224,
+    "ast_hash": "76fd05ee98de120c2f33c85f24b7b6f4",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Milestones.md": {
+    "mtime": 1797022256.3675225,
+    "seen": 1798753788.9268234,
+    "ast_hash": "b685358c4b0d9e2b2f4c2b5a704f827a",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/PR-Code-Review-Guidelines.md": {
+    "mtime": 1790707611.713697,
+    "seen": 1798753788.9268248,
+    "ast_hash": "015d13cf548dea95c84830c0393b7fdc",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Project-Structure-Overview.md": {
+    "mtime": 1797022340.3646262,
+    "seen": 1798753788.926826,
+    "ast_hash": "b5ad01b2e9c617704bea4469f76fa6e1",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Roadmap.md": {
+    "mtime": 1797022259.365669,
+    "seen": 1798753788.9268272,
+    "ast_hash": "577327f5062a6323ac61256a5cd4c278",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Setup-API.md": {
+    "mtime": 1797022338.3665285,
+    "seen": 1798753788.9268289,
+    "ast_hash": "7e693923010bdc955b8b57c8c3d85358",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Setup-Web.md": {
+    "mtime": 1797022339.3655772,
+    "seen": 1798753788.92683,
+    "ast_hash": "0a0d8c2e65dcffa77b71cbca036654e5",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Sitemap.md": {
+    "mtime": 1797022249.3711808,
+    "seen": 1798753788.9268312,
+    "ast_hash": "e51fe02721f5f3066579ed12bba017ab",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Software-Engineering-4Ps.md": {
+    "mtime": 1797022236.3675456,
+    "seen": 1798753788.9268327,
+    "ast_hash": "c61b510969f448d4ebd0bbdff0483634",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Software-Engineering-Information-Architecture.md": {
+    "mtime": 1790707611.7143664,
+    "seen": 1798753788.9268339,
+    "ast_hash": "ade6a73603779f74f213697612a5bc1e",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Software-Engineering-Process.md": {
+    "mtime": 1797022250.3672295,
+    "seen": 1798753788.9268353,
+    "ast_hash": "02e06bd8b146d0a2af9ee868a12203f2",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Software-Engineering-Requirements.md": {
+    "mtime": 1797022355.366359,
+    "seen": 1798753788.9268363,
+    "ast_hash": "f785e4cfeade008ce1e69d309b3869b5",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Software-Engineering-UML-Diagrams.md": {
+    "mtime": 1797022186.3681028,
+    "seen": 1798753788.9268374,
+    "ast_hash": "28a2faca5fd77f2279052f48edae58c1",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Testing-Strategy.md": {
+    "mtime": 1790707611.714966,
+    "seen": 1798753788.9268389,
+    "ast_hash": "e2bf15bf3d6641438e3c70a45ca6d1c6",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/UML-Activity-Diagrams.md": {
+    "mtime": 1797022190.365298,
+    "seen": 1798753788.9268398,
+    "ast_hash": "c71b88cf0618bcf2e9fc3d689e79c109",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/UML-Class-Diagrams.md": {
+    "mtime": 1797022188.3662004,
+    "seen": 1798753788.9268413,
+    "ast_hash": "38d79b69ef01bb523ea78fe7f1395c20",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/UML-Component-Diagrams.md": {
+    "mtime": 1797022268.3671088,
+    "seen": 1798753788.9268427,
+    "ast_hash": "c2494a0b6a266de376ec8319ac19ffd3",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/UML-Deployment-Diagrams.md": {
+    "mtime": 1797022269.3661575,
+    "seen": 1798753788.926844,
+    "ast_hash": "3734ead0d18479b939f2a638718fcae7",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/UML-Sequence-Diagrams.md": {
+    "mtime": 1797022189.3662493,
+    "seen": 1798753788.926845,
+    "ast_hash": "cdb125963360729cb8ab02773eaa028a",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/UML-Use-Case-Diagrams.md": {
+    "mtime": 1797022187.3671517,
+    "seen": 1798753788.9268467,
+    "ast_hash": "bbc96397c831fcffe00fe6f6470c821b",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/US-001-nextjs-mongodb-setup.md": {
+    "mtime": 1797022335.366382,
+    "seen": 1798753788.926848,
+    "ast_hash": "b920aad2a6018a320e8137a2c1b7f3c4",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/US-002-design-system-golden-ratio.md": {
+    "mtime": 1797022336.3654306,
+    "seen": 1798753788.9268496,
+    "ast_hash": "41ca78cd40ff19ec97af814348febc5e",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/US-003-store-hours-and-settings.md": {
+    "mtime": 1797022337.3664796,
+    "seen": 1798753788.926851,
+    "ast_hash": "8ed4bcb1df6f8705e27d86c4bc1d4a98",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/US-004-interactive-menu-catalog.md": {
+    "mtime": 1797022338.3655283,
+    "seen": 1798753788.9268527,
+    "ast_hash": "dac87abe39cdfc4768bfa5641621248f",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/US-005-pizza-configurator-modal.md": {
+    "mtime": 1797022339.3645773,
+    "seen": 1798753788.9268541,
+    "ast_hash": "8a228824d2114ea7f77128ea662aa11d",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/US-006-quick-add-and-bag-badges.md": {
+    "mtime": 1797022340.365626,
+    "seen": 1798753788.9268556,
+    "ast_hash": "7471fc7dcc0d981dcc9b06489f309bf3",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/US-007-passwordless-customer-login.md": {
+    "mtime": 1797022341.365675,
+    "seen": 1798753788.9268572,
+    "ast_hash": "716dae342378ce00327487728350a12b",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/Used-Technologies.md": {
+    "mtime": 1797022357.3664567,
+    "seen": 1798753788.9268608,
+    "ast_hash": "829453896729fb6fefcb043b31b806f5",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/User-Manual.md": {
+    "mtime": 1797022247.366083,
+    "seen": 1798753788.9268625,
+    "ast_hash": "0d50503fa75914c07ef19a8dc9798f06",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/topics/User-Stories.md": {
+    "mtime": 1797022258.3676202,
+    "seen": 1798753788.9268644,
+    "ast_hash": "bd3ac80a7f02edee7410becaf9c0e243",
+    "semantic_hash": ""
+  },
+  "web/docker-compose.yml": {
+    "mtime": 1797020202.5516934,
+    "seen": 1798753788.9268656,
+    "ast_hash": "635f5e0c78c748fd7bf67ee06fdf0b81",
+    "semantic_hash": ""
+  },
+  "specs/Writerside/images/vilatrieste-icon.svg": {
+    "mtime": 1797021995.5557811,
+    "seen": 1798753788.926867,
+    "ast_hash": "1c165e6de718cb791837153a575fc2c9",
+    "semantic_hash": ""
+  },
+  "web/public/images/bebida-coca-2l.jpg": {
+    "mtime": 1797005032.70841,
+    "seen": 1798753788.9268684,
+    "ast_hash": "fc9592407569084c5ee82ee5e03bb3a3",
+    "semantic_hash": ""
+  },
+  "web/public/images/bebida-coca-2l.webp": {
+    "mtime": 1797005032.7097251,
+    "seen": 1798753788.9268699,
+    "ast_hash": "0b1f8bb2763051ab70bcdd15afe73432",
+    "semantic_hash": ""
+  },
+  "web/public/images/bebida-guarana-2l.jpg": {
+    "mtime": 1797005032.7097251,
+    "seen": 1798753788.9268713,
+    "ast_hash": "de03b200128899206785e1365b3b84d4",
+    "semantic_hash": ""
+  },
+  "web/public/images/bebida-guarana-2l.webp": {
+    "mtime": 1797005032.71016,
+    "seen": 1798753788.9268723,
+    "ast_hash": "429999751eb2476ceb2c52c371b6b266",
+    "semantic_hash": ""
+  },
+  "web/public/images/hero-pizza.jpg": {
+    "mtime": 1797005032.7104049,
+    "seen": 1798753788.9268737,
+    "ast_hash": "d96351cdb1769befef2836307219c028",
+    "semantic_hash": ""
+  },
+  "web/public/images/hero-pizza.webp": {
+    "mtime": 1797005032.7106507,
+    "seen": 1798753788.926875,
+    "ast_hash": "98d6172861012547b901ad3f65606986",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-calabresa.jpg": {
+    "mtime": 1797005032.7106507,
+    "seen": 1798753788.9268763,
+    "ast_hash": "d59b8da138117b611fec9a325f348d1b",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-calabresa.webp": {
+    "mtime": 1797005032.71111,
+    "seen": 1798753788.9268777,
+    "ast_hash": "a14550083c69069e6dd6dfe33c884473",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-chocolate-morango.jpg": {
+    "mtime": 1797005032.71111,
+    "seen": 1798753788.9268787,
+    "ast_hash": "7cdfd0a143aae3fc2cd587be7d8098fc",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-chocolate-morango.webp": {
+    "mtime": 1797005032.71141,
+    "seen": 1798753788.92688,
+    "ast_hash": "85980daa2157d9cc1ac37b6cb1c7772b",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-especial-trieste.jpg": {
+    "mtime": 1797005032.711831,
+    "seen": 1798753788.9268813,
+    "ast_hash": "4669d8ff2bad83eefdec86a5246c0a70",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-especial-trieste.webp": {
+    "mtime": 1797005032.711831,
+    "seen": 1798753788.9268825,
+    "ast_hash": "5547802aff3cde00f61facfc875a8bb8",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-frango-catupiry.jpg": {
+    "mtime": 1797005032.7123091,
+    "seen": 1798753788.926884,
+    "ast_hash": "2c489479c1b993c37d993e35b07c45f2",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-frango-catupiry.webp": {
+    "mtime": 1797005032.7123091,
+    "seen": 1798753788.9268851,
+    "ast_hash": "3d220c6cef2733b0491a469b87b15f47",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-marguerita.jpg": {
+    "mtime": 1797005032.7124102,
+    "seen": 1798753788.9268863,
+    "ast_hash": "f238eeb3ecfabcd7fc392a877bc65219",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-marguerita.webp": {
+    "mtime": 1797005032.7130907,
+    "seen": 1798753788.9268878,
+    "ast_hash": "c2004209620e189df0be9b0be7375c2c",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-mussarela.jpg": {
+    "mtime": 1797005032.7130907,
+    "seen": 1798753788.9268887,
+    "ast_hash": "2e06c9228bb987e29f34c258e3a2177b",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-mussarela.webp": {
+    "mtime": 1797005032.7135296,
+    "seen": 1798753788.92689,
+    "ast_hash": "bedb08051c7ec8022acf0f6850ecf5a4",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-pepperoni.jpg": {
+    "mtime": 1797005032.7137954,
+    "seen": 1798753788.9268916,
+    "ast_hash": "a06d6f4746248728cdbe5020f22cf622",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-pepperoni.webp": {
+    "mtime": 1797005032.7140648,
+    "seen": 1798753788.9268925,
+    "ast_hash": "f6eb3ccfc72ab00d237f41621501f0b4",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-portuguesa.jpg": {
+    "mtime": 1797005032.7143717,
+    "seen": 1798753788.9268942,
+    "ast_hash": "15e5b8f3538fdf18ef9b50b7f9c0859a",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-portuguesa.webp": {
+    "mtime": 1797005032.7144103,
+    "seen": 1798753788.9268956,
+    "ast_hash": "40478c7cabc9f77ce49f5314d43d2103",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-quatro-queijos.jpg": {
+    "mtime": 1797005032.7149897,
+    "seen": 1798753788.9268968,
+    "ast_hash": "980651e5b75e9634ffd5604061d4e749",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-quatro-queijos.webp": {
+    "mtime": 1797005032.7149897,
+    "seen": 1798753788.9268982,
+    "ast_hash": "f02df4bf97ffe2599bd5b71bb6ff549e",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-romeu-julieta.jpg": {
+    "mtime": 1797005032.7154102,
+    "seen": 1798753788.9268997,
+    "ast_hash": "fc19cb51a9693e0c47b4d60266b4645f",
+    "semantic_hash": ""
+  },
+  "web/public/images/pizza-romeu-julieta.webp": {
+    "mtime": 1797005032.7158964,
+    "seen": 1798753788.926901,
+    "ast_hash": "1c5c945b54e26fa8d9e047579df43ae5",
+    "semantic_hash": ""
+  }
+}
