@@ -1,6 +1,6 @@
 # Pizzaria Vila Trieste — Digital Menu, Ordering & Admin Panel
 
-Digital ordering website and counter/admin panel for **Pizzaria Vila Trieste** (Jarinu, SP — Brazil), built with **Next.js 15**, **MongoDB 7**, and **Docker Compose**.
+Digital ordering website and counter/admin panel for **Pizzaria Vila Trieste**, built with **Next.js 15**, **MongoDB 7**, and **Docker Compose**.
 
 ## Repository structure
 
